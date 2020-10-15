@@ -1,4 +1,4 @@
-# Welcome to the AutoHotkey - AHK - My fav scripts Page!
+# Welcome to the AutoHotkey Page
 
 `::rscript::
 ^!ScrollLock::			; CTRL + ALT + Scroll Lock
