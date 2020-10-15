@@ -58,3 +58,20 @@ Country
 123-456-7890
 )
 </pre>
+
+<pre>
+;******************************************************************************
+;			Computer information
+;******************************************************************************
+::]myid::
+SendInput %A_UserName%
+Return
+
+::]myip::
+SendInput %A_IPAddress1%
+Return
+
+::]mycomp::
+SendInput %A_ComputerName%
+Return
+</pre>
