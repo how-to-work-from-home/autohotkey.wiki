@@ -1,3 +1,4 @@
+### [Back to Home](https://github.com/how-to-work-from-home/autohotkey/wiki)
 ```
 ;***************************************************************************************;
 ; Title:          Motivational Message Box                                              ;
