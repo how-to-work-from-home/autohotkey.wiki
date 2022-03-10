@@ -1,5 +1,11 @@
 ### [Back to Home](https://github.com/how-to-work-from-home/autohotkey/wiki)
-<pre>
+```
+;*******************************************************************************;
+; Title:          My fav AHK scripts                                            ;
+; Description:    AutoHotkey scripts that make my daily life a bit easier :)    ;
+; Author:         How To Work From Home                                         ;
+;*******************************************************************************;
+
 ; Keyboard shortcuts Matrix
 ; (hash)                #    Windows logo key
 ; (exclamation mark)    !    ALT
@@ -432,4 +438,5 @@ Return
 ::]news::
 Run, firefox.exe https://msn.com/ https://www.cnn.com/ https://www.nytimes.com/
 Return
-</pre>
+
+```
