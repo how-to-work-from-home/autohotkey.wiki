@@ -1,3 +1,4 @@
+### [Back to Home](https://github.com/how-to-work-from-home/autohotkey/wiki)
 ```
 ;**************************************************************************************
 ; Author:               How To Work From Home                                         *
