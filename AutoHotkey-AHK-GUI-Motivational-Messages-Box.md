@@ -1,4 +1,5 @@
 ### [Back to Home](https://github.com/how-to-work-from-home/autohotkey/wiki)
+### [Link to Quotes.txt](https://github.com/how-to-work-from-home/autohotkey/wiki/Quotes.txt)
 ```
 ;***************************************************************************************;
 ; Title:          Motivational Message Box                                              ;
